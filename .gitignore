@@ -1,0 +1,5 @@
+data/*.xlsx
+*.pbix
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
